@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CAFE&BARあき - 群馬県高崎市のランチカフェ＆バー。高崎駅西口より徒歩3分。週替わりランチやバー営業でお待ちしています。">
+  <title>CAFE&amp;BARあき | 群馬県高崎市</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="#top" class="site-logo">CAFE&amp;BAR<span>あき</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="nav-menu" aria-label="メインナビゲーション">
+        <ul>
+          <li><a href="#concept">コンセント</a></li>
+          <li><a href="#menu">今週のメニュー</a></li>
+          <li><a href="#barmenu">BarMenu</a></li>
+          <li><a href="#hours">ご予約・お問い合わせ</a></li>
+          <li><a href="#access">アクセス</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ヒーロー -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="./pictures/entrance.jpg" alt="" class="hero-img">
+      </div>
+      <div class="hero-inner container">
+        <p class="hero-label">CAFE &amp; BAR</p>
+        <h1 class="hero-title">あき</h1>
+        <p class="hero-sub">群馬県高崎市 ― 高崎駅西口より徒歩3分</p>
+        <p class="hero-sub">ランチタイム 11:30〜14:30</p>
+        <p class="hero-sub">バータイム 17:00〜23:00</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn--primary">今週のメニューを見る</a>
+          <a href="#hours" class="btn btn--outline">予約する</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- コンセプト -->
+    <section id="concept">
+
+      <!-- ランチ -->
+      <div class="concept-block concept-block--lunch">
+        <div class="container">
+          <header class="concept-block__header">
+            <span class="concept-block__en">Cafe / Lunch</span>
+            <h2 class="concept-block__title">LunchTime</h2>
+            <p class="concept-block__hours">11:30 〜 14:30（L.O. 13:45）／ 土・日・祝・年末年始 定休</p>
+          </header>
+          <div class="concept-block__photos concept-block__photos--4">
+            <figure class="concept-block__fig">
+              <img src="./pictures/lanch1.jpg" alt="ランチメニューイメージ" loading="lazy">
+            </figure>
+            <figure class="concept-block__fig">
+              <img src="./pictures/lanch2.jpg" alt="ランチメニューイメージ" loading="lazy">
+            </figure>
+            <figure class="concept-block__fig">
+              <img src="./pictures/lanch3.jpg" alt="ランチメニューイメージ" loading="lazy">
+            </figure>
+            <figure class="concept-block__fig">
+              <img src="./pictures/lanch4.jpg" alt="ランチメニューイメージ" loading="lazy">
+            </figure>
+          </div>
+          <p class="concept-block__desc">
+            週替わりのランチメニューを中心に、本格的な料理をカジュアルな雰囲気でお楽しみいただけます。<br>
+            地元食材を活かした料理は、インスタグラムで毎週更新中。お気軽にどうぞ。
+          </p>
+        </div>
+      </div>
+
+      <!-- バー・ディナー -->
+      <div class="concept-block concept-block--bar">
+        <div class="container">
+          <header class="concept-block__header">
+            <span class="concept-block__en">Diner &amp; Bar</span>
+            <h2 class="concept-block__title">BarTime</h2>
+            <p class="concept-block__hours">17:00 〜 23:00 ／ 日・祝・年末年始 定休</p>
+          </header>
+          <div class="concept-block__photos concept-block__photos--3">
+            <figure class="concept-block__fig">
+              <img src="./pictures/diner1.jpg" alt="バーメニューイメージ" loading="lazy">
+            </figure>
+            <figure class="concept-block__fig">
+              <img src="./pictures/diner2.png" alt="バーメニューイメージ" loading="lazy">
+            </figure>
+            <figure class="concept-block__fig">
+              <img src="./pictures/diner3.jpg" alt="バーメニューイメージ" loading="lazy">
+            </figure>
+          </div>
+          <p class="concept-block__desc">
+            落ち着いた空間でお酒とともにゆっくりとした夜をお過ごしください。<br>
+            6名様より貸し切り対応も可能です。特別なひとときのご利用もお気軽にご相談ください。
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 今週のメニュー -->
+    <section class="menu section section--alt" id="menu">
+      <div class="container">
+        <div class="section-title-wrap">
+          <h2 class="section-title">今週のメニュー</h2>
+          <p class="section-week" id="menu-week">読み込み中...</p>
+        </div>
+        <p class="menu-note">※ ランチメニューのみ掲載。内容は週替わりで変わります。</p>
+        <div class="menu-cards" id="menu-cards">
+          <!-- JavaScriptによって動的に生成されます -->
+        </div>
+        <div class="menu-instagram">
+          <p>最新メニューはInstagramでもご確認いただけます</p>
+          <a href="https://www.instagram.com/cafe_bar_aki?igsh=dWt1eW9kbnE1Ynd2"
+             target="_blank" rel="noopener noreferrer" class="btn btn--instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                 width="20" height="20" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058
+                1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664
+                4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849
+                0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057
+                1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78
+                2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072
+                4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0
+                3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948
+                0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0
+                5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759
+                6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4
+                0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796
+                0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645
+                1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            Instagramをフォロー
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- バーメニュー -->
+    <section class="barmenu" id="barmenu">
+      <div class="barmenu-hero">
+        <img src="./pictures/barmenu_header.jpg" alt="バーメニューイメージ">
+      </div>
+      <div class="barmenu-feature">
+        <div class="barmenu-feature__text">
+          <span class="barmenu-feature__en">Diner &amp; Bar</span>
+          <h2 class="barmenu-feature__title">BarMenu</h2>
+          <div class="barmenu-feature__rule"></div>
+          <p class="barmenu-feature__desc">
+            厳選したお酒とフードメニューをご用意しております。<br>
+            詳しくは店頭またはお電話にてお問い合わせください。
+          </p>
+        </div>
+        <figure class="barmenu-feature__img">
+          <img src="./pictures/barmenu_body.jpg" alt="バーメニューイメージ" loading="lazy">
+        </figure>
+      </div>
+      <div class="barmenu-thumbs">
+        <figure><img src="./pictures/barmenu1.jpg" alt="バーメニュー（1）" loading="lazy"></figure>
+        <figure><img src="./pictures/barmenu2.jpg" alt="バーメニュー（2）" loading="lazy"></figure>
+        <figure><img src="./pictures/barmenu3.jpg" alt="バーメニュー（3）" loading="lazy"></figure>
+        <figure><img src="./pictures/barmenu4.jpg" alt="バーメニュー（4）" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- 営業時間 -->
+    <section class="hours section" id="hours">
+      <div class="container">
+        <div class="reserve-cta">
+          <p>ご予約・お問い合わせ</p>
+          <a href="tel:0273222579" class="btn btn--primary btn--large">
+            &nbsp;027-322-2579
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- アクセス -->
+    <section class="access section section--alt" id="access">
+      <div class="container">
+        <h2 class="section-title">アクセス</h2>
+        <div class="access-grid">
+          <div class="access-info">
+            <dl class="access-dl">
+              <dt>住所</dt>
+              <dd>〒370-0849<br>群馬県高崎市八島町70-51</dd>
+              <dt>最寄り</dt>
+              <dd>高崎駅 西口より徒歩3分</dd>
+              <dt>電話</dt>
+              <dd><a href="tel:0273222579">027-322-2579</a></dd>
+              <dt>駐車場</dt>
+              <dd>駐車スペースはございません。<br>近隣のコインパーキングをご利用ください。</dd>
+            </dl>
+            <a href="https://www.google.com/maps/search/?api=1&query=群馬県高崎市八島町70-51"
+               target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--map">
+              Googleマップで見る →
+            </a>
+          </div>
+          <div class="access-map-placeholder">
+            <div class="map-placeholder-inner">
+              <p aria-hidden="true">📍</p>
+              <p>群馬県高崎市八島町70-51</p>
+              <p><small>高崎駅西口より徒歩3分</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-logo">CAFE&amp;BAR<span>あき</span></p>
+        <nav class="footer-nav" aria-label="フッターナビゲーション">
+          <a href="#concept">コンセプト</a>
+          <a href="#menu">今週のメニュー</a>
+          <a href="#hours">営業時間</a>
+          <a href="#access">アクセス</a>
+        </nav>
+        <div class="footer-sns">
+          <a href="https://www.instagram.com/cafe_bar_aki?igsh=dWt1eW9kbnE1Ynd2"
+             target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058
+                1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664
+                4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849
+                0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057
+                1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78
+                2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072
+                4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0
+                3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948
+                0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0
+                5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759
+                6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4
+                0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796
+                0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645
+                1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-address">
+          〒370-0849 群馬県高崎市八島町70-51　Tel: <a href="tel:0273222579">027-322-2579</a>
+        </p>
+        <p class="footer-copy">&copy; 2026 CAFE&amp;BAR あき / 株式会社ダイアキ</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
